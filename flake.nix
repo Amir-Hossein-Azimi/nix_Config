@@ -35,16 +35,21 @@
     nix-flatpak.url = "github:gmodena/nix-flatpak";
     
     # Define the NUR (Nix User Repository)
-   nur = {
-	url = "github:nix-community/NUR";
-      	inputs.nixpkgs.follows = "nixpkgs"; # Home Manager follows the Nixpkgs input
-    };
+    nur = {
+      url = "github:nix-community/NUR";
+      inputs.nixpkgs.follows = "nixpkgs"; # Home Manager follows the Nixpkgs input
+      };
   
     # Define the Chaotic repository
     #chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
-# to fix command not found
-programsdb.url = "github:wamserma/flake-programs-sqlite";
-programsdb.inputs.nixpkgs.follows = "nixpkgs";
+    # to fix command not found
+    programsdb.url = "github:wamserma/flake-programs-sqlite";
+    programsdb.inputs.nixpkgs.follows = "nixpkgs";
+
+    freesmlauncher = {
+      url = "github:FreesmTeam/FreesmLauncher";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
 ############################
 # non-flake example

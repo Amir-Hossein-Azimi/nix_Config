@@ -374,7 +374,7 @@ environment.systemPackages = with pkgs; [
     steamtinkerlaunch
     love
     protontricks
-    prismlauncher
+    inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.freesmlauncher
     protonup-qt
     dxvk
     winetricks
@@ -472,7 +472,7 @@ environment.systemPackages = with pkgs; [
     ################################################
     # Virtualization & Containers
     ################################################
-    (pkgs.qemu_full.override { cephSupport = false; enableDocs = false; })
+    qemu_kvm
     samba
     # OVMF
     # SDL2
