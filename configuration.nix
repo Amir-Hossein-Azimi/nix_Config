@@ -442,7 +442,7 @@ environment.systemPackages = with pkgs; [
     sshpass
     conda
     nodejs
-    nvtopPackages.full
+    nvtop
     sqlitebrowser
     #python3
     #bun
